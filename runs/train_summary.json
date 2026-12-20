@@ -1,0 +1,26 @@
+{
+ "waveunroll_main": {
+  "final_val_snr_imp": 7.423514366149902,
+  "params": 24501
+ },
+ "plain_cnn": {
+  "final_val_snr_imp": 7.315063953399658,
+  "params": 28353
+ },
+ "abl_no_residual": {
+  "final_val_snr_imp": 3.072204113006592,
+  "params": 24501
+ },
+ "abl_fixed_thresh": {
+  "final_val_snr_imp": 6.602492332458496,
+  "params": 24489
+ },
+ "abl_stage1": {
+  "final_val_snr_imp": 5.803927421569824,
+  "params": 8167
+ },
+ "abl_haar": {
+  "final_val_snr_imp": 6.445075035095215,
+  "params": 24501
+ }
+}

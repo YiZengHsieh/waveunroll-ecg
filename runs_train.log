@@ -1,0 +1,133 @@
+/home/hatch/workspace/github-code/2026-12-21-tsp-paper1/train.py:65: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss)
+[waveunroll_main] epoch 1/25 mse=0.04714 val SNRimp(bw,0dB)=5.45 dB
+[waveunroll_main] epoch 2/25 mse=0.04376 val SNRimp(bw,0dB)=5.41 dB
+[waveunroll_main] epoch 3/25 mse=0.04402 val SNRimp(bw,0dB)=6.00 dB
+[waveunroll_main] epoch 4/25 mse=0.04095 val SNRimp(bw,0dB)=5.94 dB
+[waveunroll_main] epoch 5/25 mse=0.04334 val SNRimp(bw,0dB)=6.02 dB
+[waveunroll_main] epoch 6/25 mse=0.04327 val SNRimp(bw,0dB)=6.23 dB
+[waveunroll_main] epoch 7/25 mse=0.03693 val SNRimp(bw,0dB)=6.46 dB
+[waveunroll_main] epoch 8/25 mse=0.03552 val SNRimp(bw,0dB)=6.17 dB
+[waveunroll_main] epoch 9/25 mse=0.04145 val SNRimp(bw,0dB)=6.77 dB
+[waveunroll_main] epoch 10/25 mse=0.03632 val SNRimp(bw,0dB)=6.33 dB
+[waveunroll_main] epoch 11/25 mse=0.03514 val SNRimp(bw,0dB)=6.35 dB
+[waveunroll_main] epoch 12/25 mse=0.03422 val SNRimp(bw,0dB)=6.92 dB
+[waveunroll_main] epoch 13/25 mse=0.03787 val SNRimp(bw,0dB)=6.95 dB
+[waveunroll_main] epoch 14/25 mse=0.03722 val SNRimp(bw,0dB)=6.86 dB
+[waveunroll_main] epoch 15/25 mse=0.03567 val SNRimp(bw,0dB)=6.71 dB
+[waveunroll_main] epoch 16/25 mse=0.03168 val SNRimp(bw,0dB)=7.28 dB
+[waveunroll_main] epoch 17/25 mse=0.03589 val SNRimp(bw,0dB)=6.92 dB
+[waveunroll_main] epoch 18/25 mse=0.03592 val SNRimp(bw,0dB)=6.76 dB
+[waveunroll_main] epoch 19/25 mse=0.03758 val SNRimp(bw,0dB)=7.37 dB
+[waveunroll_main] epoch 20/25 mse=0.03335 val SNRimp(bw,0dB)=7.33 dB
+[waveunroll_main] epoch 21/25 mse=0.03373 val SNRimp(bw,0dB)=7.27 dB
+[waveunroll_main] epoch 22/25 mse=0.02966 val SNRimp(bw,0dB)=7.32 dB
+[waveunroll_main] epoch 23/25 mse=0.03352 val SNRimp(bw,0dB)=7.53 dB
+[waveunroll_main] epoch 24/25 mse=0.03815 val SNRimp(bw,0dB)=7.45 dB
+[waveunroll_main] epoch 25/25 mse=0.03329 val SNRimp(bw,0dB)=7.42 dB
+[waveunroll_main] done in 163.6s, params=24501
+[plain_cnn] epoch 1/25 mse=0.07585 val SNRimp(bw,0dB)=4.63 dB
+[plain_cnn] epoch 2/25 mse=0.05026 val SNRimp(bw,0dB)=5.12 dB
+[plain_cnn] epoch 3/25 mse=0.04659 val SNRimp(bw,0dB)=5.62 dB
+[plain_cnn] epoch 4/25 mse=0.04129 val SNRimp(bw,0dB)=6.62 dB
+[plain_cnn] epoch 5/25 mse=0.04221 val SNRimp(bw,0dB)=6.19 dB
+[plain_cnn] epoch 6/25 mse=0.04107 val SNRimp(bw,0dB)=6.72 dB
+[plain_cnn] epoch 7/25 mse=0.03553 val SNRimp(bw,0dB)=6.39 dB
+[plain_cnn] epoch 8/25 mse=0.03415 val SNRimp(bw,0dB)=6.80 dB
+[plain_cnn] epoch 9/25 mse=0.04298 val SNRimp(bw,0dB)=6.65 dB
+[plain_cnn] epoch 10/25 mse=0.03543 val SNRimp(bw,0dB)=6.40 dB
+[plain_cnn] epoch 11/25 mse=0.03481 val SNRimp(bw,0dB)=6.57 dB
+[plain_cnn] epoch 12/25 mse=0.03378 val SNRimp(bw,0dB)=7.06 dB
+[plain_cnn] epoch 13/25 mse=0.03716 val SNRimp(bw,0dB)=7.30 dB
+[plain_cnn] epoch 14/25 mse=0.03585 val SNRimp(bw,0dB)=6.69 dB
+[plain_cnn] epoch 15/25 mse=0.03465 val SNRimp(bw,0dB)=6.90 dB
+[plain_cnn] epoch 16/25 mse=0.03101 val SNRimp(bw,0dB)=7.18 dB
+[plain_cnn] epoch 17/25 mse=0.03481 val SNRimp(bw,0dB)=7.38 dB
+[plain_cnn] epoch 18/25 mse=0.03564 val SNRimp(bw,0dB)=6.54 dB
+[plain_cnn] epoch 19/25 mse=0.03697 val SNRimp(bw,0dB)=7.68 dB
+[plain_cnn] epoch 20/25 mse=0.03291 val SNRimp(bw,0dB)=7.56 dB
+[plain_cnn] epoch 21/25 mse=0.03267 val SNRimp(bw,0dB)=7.29 dB
+[plain_cnn] epoch 22/25 mse=0.02925 val SNRimp(bw,0dB)=7.40 dB
+[plain_cnn] epoch 23/25 mse=0.03315 val SNRimp(bw,0dB)=7.57 dB
+[plain_cnn] epoch 24/25 mse=0.03693 val SNRimp(bw,0dB)=7.33 dB
+[plain_cnn] epoch 25/25 mse=0.03247 val SNRimp(bw,0dB)=7.32 dB
+[plain_cnn] done in 82.9s, params=28353
+[abl_no_residual] epoch 1/12 mse=0.05334 val SNRimp(bw,0dB)=2.95 dB
+[abl_no_residual] epoch 2/12 mse=0.05388 val SNRimp(bw,0dB)=2.97 dB
+[abl_no_residual] epoch 3/12 mse=0.05852 val SNRimp(bw,0dB)=2.99 dB
+[abl_no_residual] epoch 4/12 mse=0.05538 val SNRimp(bw,0dB)=3.02 dB
+[abl_no_residual] epoch 5/12 mse=0.05515 val SNRimp(bw,0dB)=3.03 dB
+[abl_no_residual] epoch 6/12 mse=0.05910 val SNRimp(bw,0dB)=3.04 dB
+[abl_no_residual] epoch 7/12 mse=0.05657 val SNRimp(bw,0dB)=3.06 dB
+[abl_no_residual] epoch 8/12 mse=0.05233 val SNRimp(bw,0dB)=3.06 dB
+[abl_no_residual] epoch 9/12 mse=0.06042 val SNRimp(bw,0dB)=3.07 dB
+[abl_no_residual] epoch 10/12 mse=0.05443 val SNRimp(bw,0dB)=3.07 dB
+[abl_no_residual] epoch 11/12 mse=0.05229 val SNRimp(bw,0dB)=3.07 dB
+[abl_no_residual] epoch 12/12 mse=0.05537 val SNRimp(bw,0dB)=3.07 dB
+[abl_no_residual] done in 10.1s, params=24501
+[abl_fixed_thresh] epoch 1/12 mse=0.04658 val SNRimp(bw,0dB)=5.51 dB
+[abl_fixed_thresh] epoch 2/12 mse=0.04370 val SNRimp(bw,0dB)=5.28 dB
+[abl_fixed_thresh] epoch 3/12 mse=0.04367 val SNRimp(bw,0dB)=6.06 dB
+[abl_fixed_thresh] epoch 4/12 mse=0.04060 val SNRimp(bw,0dB)=6.05 dB
+[abl_fixed_thresh] epoch 5/12 mse=0.04305 val SNRimp(bw,0dB)=5.92 dB
+[abl_fixed_thresh] epoch 6/12 mse=0.04258 val SNRimp(bw,0dB)=6.34 dB
+[abl_fixed_thresh] epoch 7/12 mse=0.03671 val SNRimp(bw,0dB)=6.40 dB
+[abl_fixed_thresh] epoch 8/12 mse=0.03573 val SNRimp(bw,0dB)=6.27 dB
+[abl_fixed_thresh] epoch 9/12 mse=0.04134 val SNRimp(bw,0dB)=6.50 dB
+[abl_fixed_thresh] epoch 10/12 mse=0.03718 val SNRimp(bw,0dB)=6.62 dB
+[abl_fixed_thresh] epoch 11/12 mse=0.03588 val SNRimp(bw,0dB)=6.51 dB
+[abl_fixed_thresh] epoch 12/12 mse=0.03592 val SNRimp(bw,0dB)=6.60 dB
+[abl_fixed_thresh] done in 77.2s, params=24489
+[abl_stage1] epoch 1/12 mse=0.05301 val SNRimp(bw,0dB)=4.93 dB
+[abl_stage1] epoch 2/12 mse=0.04632 val SNRimp(bw,0dB)=5.13 dB
+[abl_stage1] epoch 3/12 mse=0.04724 val SNRimp(bw,0dB)=5.47 dB
+[abl_stage1] epoch 4/12 mse=0.04385 val SNRimp(bw,0dB)=5.48 dB
+[abl_stage1] epoch 5/12 mse=0.04622 val SNRimp(bw,0dB)=5.06 dB
+[abl_stage1] epoch 6/12 mse=0.04620 val SNRimp(bw,0dB)=5.90 dB
+[abl_stage1] epoch 7/12 mse=0.04103 val SNRimp(bw,0dB)=5.85 dB
+[abl_stage1] epoch 8/12 mse=0.03974 val SNRimp(bw,0dB)=5.57 dB
+[abl_stage1] epoch 9/12 mse=0.04555 val SNRimp(bw,0dB)=5.76 dB
+[abl_stage1] epoch 10/12 mse=0.04116 val SNRimp(bw,0dB)=5.82 dB
+[abl_stage1] epoch 11/12 mse=0.03954 val SNRimp(bw,0dB)=5.72 dB
+[abl_stage1] epoch 12/12 mse=0.04048 val SNRimp(bw,0dB)=5.80 dB
+[abl_stage1] done in 24.4s, params=8167
+[abl_haar] epoch 1/12 mse=0.04546 val SNRimp(bw,0dB)=5.77 dB
+[abl_haar] epoch 2/12 mse=0.04304 val SNRimp(bw,0dB)=5.70 dB
+[abl_haar] epoch 3/12 mse=0.04338 val SNRimp(bw,0dB)=6.20 dB
+[abl_haar] epoch 4/12 mse=0.04010 val SNRimp(bw,0dB)=6.12 dB
+[abl_haar] epoch 5/12 mse=0.04279 val SNRimp(bw,0dB)=6.08 dB
+[abl_haar] epoch 6/12 mse=0.04271 val SNRimp(bw,0dB)=6.47 dB
+[abl_haar] epoch 7/12 mse=0.03705 val SNRimp(bw,0dB)=6.35 dB
+[abl_haar] epoch 8/12 mse=0.03622 val SNRimp(bw,0dB)=6.23 dB
+[abl_haar] epoch 9/12 mse=0.04197 val SNRimp(bw,0dB)=6.50 dB
+[abl_haar] epoch 10/12 mse=0.03762 val SNRimp(bw,0dB)=6.52 dB
+[abl_haar] epoch 11/12 mse=0.03666 val SNRimp(bw,0dB)=6.39 dB
+[abl_haar] epoch 12/12 mse=0.03674 val SNRimp(bw,0dB)=6.45 dB
+[abl_haar] done in 76.9s, params=24501
+{
+ "waveunroll_main": {
+  "final_val_snr_imp": 7.423514366149902,
+  "params": 24501
+ },
+ "plain_cnn": {
+  "final_val_snr_imp": 7.315063953399658,
+  "params": 28353
+ },
+ "abl_no_residual": {
+  "final_val_snr_imp": 3.072204113006592,
+  "params": 24501
+ },
+ "abl_fixed_thresh": {
+  "final_val_snr_imp": 6.602492332458496,
+  "params": 24489
+ },
+ "abl_stage1": {
+  "final_val_snr_imp": 5.803927421569824,
+  "params": 8167
+ },
+ "abl_haar": {
+  "final_val_snr_imp": 6.445075035095215,
+  "params": 24501
+ }
+}
